@@ -1,3 +1,13 @@
+# [2.2.0](https://github.com/imgarylai/use-tw-zipcode/compare/v2.1.3...v2.2.0) (2026-12-26)
+
+### Bug Fixes
+
+- **data:** use the official names 峨眉鄉 and 阿里山鄉 ([d89153c](https://github.com/imgarylai/use-tw-zipcode/commit/d89153c423726484605b0bbb43a7db0787a9d9ed))
+
+### Features
+
+- export the data without React as use-tw-zipcode/data ([392d3e5](https://github.com/imgarylai/use-tw-zipcode/commit/392d3e5f576115000ba4c7ce591fe2e590cd8859))
+
 ## [2.1.3](https://github.com/imgarylai/use-tw-zipcode/compare/v2.1.2...v2.1.3) (2026-08-18)
 
 ### Bug Fixes
