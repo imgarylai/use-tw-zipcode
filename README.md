@@ -49,6 +49,16 @@ export default function App() {
 }
 ```
 
+## Data only 只使用資料
+
+不需要 React 時（例如在伺服器上），可以只匯入資料。
+
+```js
+import { cities, districts, zipCodes } from 'use-tw-zipcode/data';
+
+zipCodes['台北市']['中正區']; // '100'
+```
+
 ## Live Demo 線上 Demo
 
 [https://laigary.com/labs/use-tw-zipcode](https://laigary.com/labs/use-tw-zipcode)
