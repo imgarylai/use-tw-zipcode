@@ -59,6 +59,13 @@ import { cities, districts, zipCodes } from 'use-tw-zipcode/data';
 zipCodes['台北市']['中正區']; // '100'
 ```
 
+## Related packages 相關套件
+
+- [taiwan-validator](https://github.com/imgarylai/taiwan-validator)：驗證身分證字號、統一編號、電話、車牌等號碼
+- [use-country-list-zh](https://github.com/imgarylai/use-country-list-zh)：中文國家選擇器，可用英文搜尋（React Hook）
+- [taiwan-calendar](https://github.com/imgarylai/taiwan-calendar)：政府辦公日曆：是否上班、計算工作日、假日順延
+- [taiwan-legal-institutions](https://github.com/imgarylai/taiwan-legal-institutions)：法院、檢察署、監獄等機關的名稱、地址與查詢
+
 ## Live Demo 線上 Demo
 
 [https://laigary.com/labs/use-tw-zipcode](https://laigary.com/labs/use-tw-zipcode)
